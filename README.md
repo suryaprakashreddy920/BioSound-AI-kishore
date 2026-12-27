@@ -50,7 +50,7 @@ On Windows, if a trained-model run reports a PyTorch DLL-load error, install the
 
 ## Deploy to Streamlit Community Cloud
 
-1. Create a private GitHub repository and upload the contents of this project folder. Keep `.gitignore`; do not upload `.venv/`, `data/biosound.sqlite3`, BirdCLEF datasets, trained model weights, or credentials. The included synthetic WAV is safe to include.
+1. Upload the contents of this project folder to a GitHub repository. If you do not want the source code to be public, make the repository private; Community Cloud supports private repositories after you authorize access. Keep `.gitignore`; do not upload `.venv/`, `data/biosound.sqlite3`, BirdCLEF datasets, trained model weights, or credentials. The included synthetic WAV is safe to include.
 2. Sign in at [Streamlit Community Cloud](https://share.streamlit.io/) with GitHub. If the repository is private, connect the GitHub account under **Settings → Linked accounts** and authorize access to that repository.
 3. Select **Create app → Yup, I have an app**, then select the repository, its `main` branch, and `app.py`.
 4. In **Advanced settings**, choose Python 3.11, then deploy. Community Cloud will provide the public `*.streamlit.app` URL when startup succeeds.
